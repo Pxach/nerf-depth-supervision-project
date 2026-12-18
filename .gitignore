@@ -1,0 +1,22 @@
+# Datasets: download instructions in data/README.md
+data/raw/*
+!data/raw/.gitkeep
+
+# Large run artifacts, kept only locally
+*.pt
+*.npz
+*.ply
+results/smoke_tests/
+
+# Per-view renders: only the first evaluation view (test_000_*) of each run is tracked
+results/*/runs/*/test_*.png
+!results/*/runs/*/test_000_*.png
+results/*/dev_runs/**/*.png
+
+# Python, Jupyter and editor files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.idea/
+.vscode/
+~$*
