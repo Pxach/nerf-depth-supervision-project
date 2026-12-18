@@ -1,0 +1,139 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "horns",
+    "n_views": 9,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "horns_9v_seed0_ks_lam0.1",
+  "train_views": [
+    1,
+    9,
+    15,
+    23,
+    30,
+    38,
+    46,
+    53,
+    61
+  ],
+  "eval_views": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 10996,
+    "n_rays": 36019,
+    "per_view": 4002.1111111111113,
+    "mean_reproj_px": 0.8612067699432373
+  },
+  "train_time_s": 3843.067033290863,
+  "eval_time_s": 84.15921115875244,
+  "mean": {
+    "psnr": 22.173874080181122,
+    "ssim": 0.6659559458494186,
+    "lpips": 0.4460800066590309,
+    "heldout_absrel": 0.022659601643681526,
+    "heldout_absrel_median": 0.0087356586009264,
+    "heldout_t_mae": 0.006455938331782818,
+    "n_heldout_points": 13929
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 22.995223999023438,
+      "ssim": 0.6466852426528931,
+      "lpips": 0.4601070284843445
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 21.29241943359375,
+      "ssim": 0.6029313206672668,
+      "lpips": 0.4956642687320709
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 24.620423316955566,
+      "ssim": 0.7023366093635559,
+      "lpips": 0.42591583728790283
+    },
+    {
+      "idx": 3,
+      "frame": 24,
+      "psnr": 23.726634979248047,
+      "ssim": 0.6990976333618164,
+      "lpips": 0.4249047338962555
+    },
+    {
+      "idx": 4,
+      "frame": 32,
+      "psnr": 23.193066120147705,
+      "ssim": 0.6901798844337463,
+      "lpips": 0.4247344434261322
+    },
+    {
+      "idx": 5,
+      "frame": 40,
+      "psnr": 23.89629364013672,
+      "ssim": 0.7117406725883484,
+      "lpips": 0.4057379961013794
+    },
+    {
+      "idx": 6,
+      "frame": 48,
+      "psnr": 21.581625938415527,
+      "ssim": 0.6744735836982727,
+      "lpips": 0.45114314556121826
+    },
+    {
+      "idx": 7,
+      "frame": 56,
+      "psnr": 16.085305213928223,
+      "ssim": 0.6002026200294495,
+      "lpips": 0.4804325997829437
+    }
+  ]
+}

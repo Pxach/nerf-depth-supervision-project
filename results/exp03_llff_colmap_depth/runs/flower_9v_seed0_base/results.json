@@ -1,0 +1,109 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "flower",
+    "n_views": 9,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.0,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "flower_9v_seed0_base",
+  "train_views": [
+    1,
+    5,
+    9,
+    12,
+    17,
+    21,
+    25,
+    28,
+    33
+  ],
+  "eval_views": [
+    0,
+    8,
+    16,
+    24,
+    32
+  ],
+  "depth_stats": {},
+  "train_time_s": 3245.448375940323,
+  "eval_time_s": 61.336993932724,
+  "mean": {
+    "psnr": 23.458409786224365,
+    "ssim": 0.7052673697471619,
+    "lpips": 0.3351682186126709,
+    "heldout_absrel": 0.06332144886255264,
+    "heldout_absrel_median": 0.027282267808914185,
+    "heldout_t_mae": 0.021015334874391556,
+    "n_heldout_points": 1688
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 22.611184120178223,
+      "ssim": 0.6713728904724121,
+      "lpips": 0.36969926953315735
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 24.091739654541016,
+      "ssim": 0.7217428088188171,
+      "lpips": 0.3286571204662323
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 22.568280696868896,
+      "ssim": 0.6823905110359192,
+      "lpips": 0.34423723816871643
+    },
+    {
+      "idx": 3,
+      "frame": 24,
+      "psnr": 24.061307907104492,
+      "ssim": 0.7321664690971375,
+      "lpips": 0.30352431535720825
+    },
+    {
+      "idx": 4,
+      "frame": 32,
+      "psnr": 23.9595365524292,
+      "ssim": 0.7186641693115234,
+      "lpips": 0.32972314953804016
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 6,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_6v_seed0_ks_lam0.1",
+  "train_views": [
+    1,
+    4,
+    7,
+    12,
+    15,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 2319,
+    "n_rays": 5840,
+    "per_view": 973.3333333333334,
+    "mean_reproj_px": 0.9417608976364136
+  },
+  "train_time_s": 4183.567642450333,
+  "eval_time_s": 34.80979895591736,
+  "mean": {
+    "psnr": 23.170355161031086,
+    "ssim": 0.6869878967603048,
+    "lpips": 0.40986434618632,
+    "heldout_absrel": 0.02344704419374466,
+    "heldout_absrel_median": 0.006582098081707954,
+    "heldout_t_mae": 0.010336995124816895,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 22.368531227111816,
+      "ssim": 0.6609438061714172,
+      "lpips": 0.42645561695098877
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 23.592021465301514,
+      "ssim": 0.705629825592041,
+      "lpips": 0.40326830744743347
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 23.55051279067993,
+      "ssim": 0.694390058517456,
+      "lpips": 0.3998691141605377
+    }
+  ]
+}

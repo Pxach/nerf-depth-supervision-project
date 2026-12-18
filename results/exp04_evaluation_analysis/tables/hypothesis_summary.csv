@@ -1,0 +1,5 @@
+hypothesis,evidence,rule,verdict
+"H1 image quality, largest gain at ≤5 views",mean ΔPSNR ≤5 views -0.34 dB vs ≥10 views -0.23 dB; ΔLPIPS ≤5 views +0.014,ΔPSNR(≤5) > 0 and > ΔPSNR(≥10),not supported
+H2 geometry improves,"depth MAE and Chamfer both improve in 25% of (scene, views) settings; mean ΔChamfer +0.0232, mean ΔMAE +0.0475",≥75% of settings improve on both,not supported
+H3 clean depth helps more than sparse/noisy depth,at [3] views: synthetic ΔPSNR +0.26 dB vs LLFF +3.83 dB; synthetic ablation: clean +1.02 dB vs noisy/outlier mean +1.19 dB,synthetic gain > LLFF gain at matching view counts,not supported
+H4 intermediate λ is best (geometry vs rendering trade-off),PSNR-optimal λ is intermediate in 25% of view counts; Chamfer-optimal λ ≥ PSNR-optimal λ in 100%,intermediate λ best for PSNR in ≥50% and geometry prefers ≥ λ,partially supported

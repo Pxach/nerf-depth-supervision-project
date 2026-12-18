@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 9,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.0,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_9v_seed0_base",
+  "train_views": [
+    1,
+    3,
+    5,
+    7,
+    10,
+    12,
+    14,
+    17,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {},
+  "train_time_s": 3418.8418111801147,
+  "eval_time_s": 34.030707120895386,
+  "mean": {
+    "psnr": 23.80856116612752,
+    "ssim": 0.7127856214841207,
+    "lpips": 0.3868002990881602,
+    "heldout_absrel": 0.07103240489959717,
+    "heldout_absrel_median": 0.03641236945986748,
+    "heldout_t_mae": 0.027098510414361954,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 22.937333583831787,
+      "ssim": 0.6870962977409363,
+      "lpips": 0.4026174545288086
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 24.33863878250122,
+      "ssim": 0.7322356104850769,
+      "lpips": 0.3756067156791687
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 24.14971113204956,
+      "ssim": 0.7190249562263489,
+      "lpips": 0.3821767270565033
+    }
+  ]
+}

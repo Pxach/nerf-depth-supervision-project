@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "l1",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_3v_seed0_l1_lam0.1",
+  "train_views": [
+    1,
+    10,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 1498,
+    "n_rays": 3314,
+    "per_view": 1104.6666666666667,
+    "mean_reproj_px": 0.7172126173973083
+  },
+  "train_time_s": 4116.1416754722595,
+  "eval_time_s": 33.6262788772583,
+  "mean": {
+    "psnr": 20.746848583221436,
+    "ssim": 0.6045053402582804,
+    "lpips": 0.45469650626182556,
+    "heldout_absrel": 0.04275679215788841,
+    "heldout_absrel_median": 0.011090700514614582,
+    "heldout_t_mae": 0.017440857365727425,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 21.516497135162354,
+      "ssim": 0.6438701748847961,
+      "lpips": 0.43177810311317444
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 21.85222625732422,
+      "ssim": 0.6572617292404175,
+      "lpips": 0.415608286857605
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 18.871822357177734,
+      "ssim": 0.5123841166496277,
+      "lpips": 0.5167031288146973
+    }
+  ]
+}

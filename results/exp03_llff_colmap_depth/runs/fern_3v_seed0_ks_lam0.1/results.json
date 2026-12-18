@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_3v_seed0_ks_lam0.1",
+  "train_views": [
+    1,
+    10,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 1498,
+    "n_rays": 3314,
+    "per_view": 1104.6666666666667,
+    "mean_reproj_px": 0.7172126173973083
+  },
+  "train_time_s": 4030.0224299430847,
+  "eval_time_s": 32.2829749584198,
+  "mean": {
+    "psnr": 20.895822445551556,
+    "ssim": 0.6102337042490641,
+    "lpips": 0.44733405113220215,
+    "heldout_absrel": 0.04761818051338196,
+    "heldout_absrel_median": 0.009926039725542068,
+    "heldout_t_mae": 0.01711939089000225,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 21.611101627349854,
+      "ssim": 0.6516812443733215,
+      "lpips": 0.42045754194259644
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 22.212867736816406,
+      "ssim": 0.6637940406799316,
+      "lpips": 0.4126318097114563
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 18.863497972488403,
+      "ssim": 0.5152258276939392,
+      "lpips": 0.5089128017425537
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "full_model",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": "fullmodel"
+  },
+  "run": "fern_3v_seed0_ks_lam0.1_fullmodel",
+  "train_views": [
+    1,
+    10,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "full_model",
+    "n_points": 1407,
+    "n_rays": 3210,
+    "per_view": 1070.0,
+    "mean_reproj_px": 1.2735158205032349
+  },
+  "train_time_s": 3885.4434468746185,
+  "eval_time_s": 31.382465839385986,
+  "mean": {
+    "psnr": 20.975420077641804,
+    "ssim": 0.6189316709836324,
+    "lpips": 0.4410865902900696,
+    "heldout_absrel": 0.03201049193739891,
+    "heldout_absrel_median": 0.007090100087225437,
+    "heldout_t_mae": 0.012837950140237808,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 21.834030151367188,
+      "ssim": 0.661579430103302,
+      "lpips": 0.4140895903110504
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 22.569265365600586,
+      "ssim": 0.6775719523429871,
+      "lpips": 0.40165629982948303
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 18.52296471595764,
+      "ssim": 0.5176436305046082,
+      "lpips": 0.5075138807296753
+    }
+  ]
+}

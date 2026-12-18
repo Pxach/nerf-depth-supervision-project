@@ -1,0 +1,127 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "horns",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.0,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "horns_3v_seed0_base",
+  "train_views": [
+    1,
+    30,
+    61
+  ],
+  "eval_views": [
+    0,
+    8,
+    16,
+    24,
+    32,
+    40,
+    48,
+    56
+  ],
+  "depth_stats": {},
+  "train_time_s": 3283.0457787513733,
+  "eval_time_s": 94.76664280891418,
+  "mean": {
+    "psnr": 12.816649675369263,
+    "ssim": 0.22807401046156883,
+    "lpips": 0.6495138630270958,
+    "heldout_absrel": 0.5233669877052307,
+    "heldout_absrel_median": 0.577966570854187,
+    "heldout_t_mae": 0.4028352200984955,
+    "n_heldout_points": 13929
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 14.336167573928833,
+      "ssim": 0.29633381962776184,
+      "lpips": 0.6153104305267334
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 12.2104811668396,
+      "ssim": 0.18820767104625702,
+      "lpips": 0.6689128279685974
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 12.928718328475952,
+      "ssim": 0.24180300533771515,
+      "lpips": 0.6410505771636963
+    },
+    {
+      "idx": 3,
+      "frame": 24,
+      "psnr": 12.478892803192139,
+      "ssim": 0.2035685032606125,
+      "lpips": 0.6632617712020874
+    },
+    {
+      "idx": 4,
+      "frame": 32,
+      "psnr": 13.558335304260254,
+      "ssim": 0.2498079091310501,
+      "lpips": 0.6322522163391113
+    },
+    {
+      "idx": 5,
+      "frame": 40,
+      "psnr": 12.226952314376831,
+      "ssim": 0.19585007429122925,
+      "lpips": 0.6700236201286316
+    },
+    {
+      "idx": 6,
+      "frame": 48,
+      "psnr": 14.508674144744873,
+      "ssim": 0.27795279026031494,
+      "lpips": 0.6153630018234253
+    },
+    {
+      "idx": 7,
+      "frame": 56,
+      "psnr": 10.28497576713562,
+      "ssim": 0.17106831073760986,
+      "lpips": 0.6899364590644836
+    }
+  ]
+}

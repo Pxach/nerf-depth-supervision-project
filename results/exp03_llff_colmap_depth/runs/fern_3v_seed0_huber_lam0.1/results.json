@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "huber",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_3v_seed0_huber_lam0.1",
+  "train_views": [
+    1,
+    10,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 1498,
+    "n_rays": 3314,
+    "per_view": 1104.6666666666667,
+    "mean_reproj_px": 0.7172126173973083
+  },
+  "train_time_s": 4065.7648417949677,
+  "eval_time_s": 33.571173667907715,
+  "mean": {
+    "psnr": 20.594613552093506,
+    "ssim": 0.5991789698600769,
+    "lpips": 0.45502955714861554,
+    "heldout_absrel": 0.05144109949469566,
+    "heldout_absrel_median": 0.013429181650280952,
+    "heldout_t_mae": 0.02111881971359253,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 21.417481899261475,
+      "ssim": 0.6411215662956238,
+      "lpips": 0.4315272569656372
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 21.747663021087646,
+      "ssim": 0.650875985622406,
+      "lpips": 0.4171924293041229
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 18.618695735931396,
+      "ssim": 0.5055393576622009,
+      "lpips": 0.5163689851760864
+    }
+  ]
+}

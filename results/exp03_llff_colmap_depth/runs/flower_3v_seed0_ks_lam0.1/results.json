@@ -1,0 +1,109 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "flower",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": true,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "flower_3v_seed0_ks_lam0.1",
+  "train_views": [
+    1,
+    17,
+    33
+  ],
+  "eval_views": [
+    0,
+    8,
+    16,
+    24,
+    32
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 1943,
+    "n_rays": 4289,
+    "per_view": 1429.6666666666667,
+    "mean_reproj_px": 1.016544222831726
+  },
+  "train_time_s": 8176.671209096909,
+  "eval_time_s": 51.28321886062622,
+  "mean": {
+    "psnr": 20.0317440032959,
+    "ssim": 0.573909467458725,
+    "lpips": 0.4258463442325592,
+    "heldout_absrel": 0.10828574746847153,
+    "heldout_absrel_median": 0.0376376211643219,
+    "heldout_t_mae": 0.03180811181664467,
+    "n_heldout_points": 1688
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 23.58790636062622,
+      "ssim": 0.7095040678977966,
+      "lpips": 0.3592255115509033
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 14.303089380264282,
+      "ssim": 0.32790881395339966,
+      "lpips": 0.5690074563026428
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 24.70388889312744,
+      "ssim": 0.759324848651886,
+      "lpips": 0.3151298463344574
+    },
+    {
+      "idx": 3,
+      "frame": 24,
+      "psnr": 14.611822366714478,
+      "ssim": 0.361807256937027,
+      "lpips": 0.539698600769043
+    },
+    {
+      "idx": 4,
+      "frame": 32,
+      "psnr": 22.95201301574707,
+      "ssim": 0.7110023498535156,
+      "lpips": 0.3461703062057495
+    }
+  ]
+}

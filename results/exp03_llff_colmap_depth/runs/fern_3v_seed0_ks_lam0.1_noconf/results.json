@@ -1,0 +1,93 @@
+{
+  "config": {
+    "dataset": "llff",
+    "data_dir": "data/nerf_llff_data",
+    "scene": "fern",
+    "n_views": 3,
+    "seed": 0,
+    "iters": 20000,
+    "batch": 1024,
+    "lr": 0.0005,
+    "N_samples": 64,
+    "N_importance": 128,
+    "chunk": 2048,
+    "near": 0.0,
+    "far": 1.0,
+    "precrop_iters": 0,
+    "precrop_frac": 0.5,
+    "white_bkgd": false,
+    "raw_noise_std": 1.0,
+    "lam": 0.1,
+    "depth_loss": "ks",
+    "depth_batch": 256,
+    "depth_on_coarse": true,
+    "huber_delta": 0.01,
+    "ks_sigma": 0.02,
+    "depth_frac": 1.0,
+    "depth_noise": 0.0,
+    "depth_outliers": 0.0,
+    "factor": 8,
+    "llffhold": 8,
+    "colmap_mode": "auto",
+    "use_conf": false,
+    "max_reproj": 2.0,
+    "min_tri_angle": 1.0,
+    "eval_max": 0,
+    "fscore_tau": 0.05,
+    "voxel": 0.01,
+    "out": "out_llff",
+    "tag": ""
+  },
+  "run": "fern_3v_seed0_ks_lam0.1_noconf",
+  "train_views": [
+    1,
+    10,
+    19
+  ],
+  "eval_views": [
+    0,
+    8,
+    16
+  ],
+  "depth_stats": {
+    "mode": "triangulate",
+    "n_points": 1498,
+    "n_rays": 3314,
+    "per_view": 1104.6666666666667,
+    "mean_reproj_px": 0.7172126173973083
+  },
+  "train_time_s": 4062.978419303894,
+  "eval_time_s": 36.00933814048767,
+  "mean": {
+    "psnr": 20.973143974939983,
+    "ssim": 0.6174957553545634,
+    "lpips": 0.4427369435628255,
+    "heldout_absrel": 0.0343877375125885,
+    "heldout_absrel_median": 0.008720770478248596,
+    "heldout_t_mae": 0.01389869675040245,
+    "n_heldout_points": 1472
+  },
+  "per_image": [
+    {
+      "idx": 0,
+      "frame": 0,
+      "psnr": 21.64482593536377,
+      "ssim": 0.6569631099700928,
+      "lpips": 0.41987156867980957
+    },
+    {
+      "idx": 1,
+      "frame": 8,
+      "psnr": 22.368323802947998,
+      "ssim": 0.6708319783210754,
+      "lpips": 0.40463465452194214
+    },
+    {
+      "idx": 2,
+      "frame": 16,
+      "psnr": 18.90628218650818,
+      "ssim": 0.524692177772522,
+      "lpips": 0.5037046074867249
+    }
+  ]
+}
